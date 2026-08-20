@@ -1,0 +1,4 @@
+chat_model_name: qwen3.5:9b
+embedding_model_name: qwen3-embedding:0.6b
+ollama_base_url: http://localhost:11434
+chat_num_ctx: 8192
