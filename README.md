@@ -1,6 +1,4 @@
-# 智扫通 Agent 教学项目（新版）
-
-这是原课程项目的独立升级版，原目录不会被覆盖。项目仍然用于演示 RAG、工具调用、中间件与动态提示词；天气、用户位置、用户 ID 和月份等工具仍为模拟数据。
+# 黑马程序员 Agent 教学项目 Demo改编版
 
 ## 当前版本基线
 LangChain 的各个 Python 包独立发版，版本号并不相同。本项目的锁文件使用截至 2026-08-18 的当前最新版：
@@ -30,8 +28,8 @@ uv run pytest
 - 模型、向量库和 RAG 服务延迟初始化；页面启动时不会立即加载数 GB 的本地模型。
 - Streamlit 使用 `st.write_stream` 的返回值保存完整回答，并把历史消息传回 Agent。
 
-## 这台电脑的模型选择
-当前机器是 Apple M5、8 核 GPU、16GB 统一内存的 MacBook Air。模型权重、KV Cache、Ollama 运行时、macOS 和其他应用会共用这 16GB，所以 Ollama 标签页的文件大小只是判断上限的第一步。
+## 模型选择
+我的笔记本是 Apple M5、8 核 GPU、16GB 统一内存的 MacBook Air。模型权重、KV Cache、Ollama 运行时、macOS 和其他应用会共用这 16GB，所以 Ollama 标签页的文件大小只是判断上限的第一步。
 
 | 模型 | Ollama 下载大小 | 在本机上的建议 |
 | --- | ---: | --- |
@@ -91,3 +89,4 @@ uv run pytest
 - [Ollama Qwen3.5 模型标签](https://ollama.com/library/qwen3.5/tags)
 - [Ollama Qwen3 模型标签](https://ollama.com/library/qwen3/tags)
 - [Ollama Qwen3 Embedding 0.6B](https://ollama.com/library/qwen3-embedding:0.6b)
+- [黑马程序员大模型RAG与Agent智能体项目实战教程](https://www.bilibili.com/video/BV1yjz5BLEoY)
